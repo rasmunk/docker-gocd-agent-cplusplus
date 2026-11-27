@@ -1,4 +1,4 @@
-FROM gocd/gocd-agent-debian-12:v25.4.0
+FROM gocd/gocd-agent-debian-13:v26.2.0
 LABEL MAINTAINER="Rasmus Munk <rasmus.munk@nbi.ku.dk>"
 
 USER root
